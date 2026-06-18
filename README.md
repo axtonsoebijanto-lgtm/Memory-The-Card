@@ -1,0 +1,2 @@
+# Memory-The-Card
+BELAJAR SERJARAH DULU
